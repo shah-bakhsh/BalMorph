@@ -1,0 +1,4 @@
+*.bin
+__pycache__/
+*.ckpt
+.ipynb_checkpoints/

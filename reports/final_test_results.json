@@ -1,0 +1,8 @@
+{
+  "lemma_accuracy": 0.0032,
+  "lemma_seen_word_accuracy": null,
+  "lemma_unseen_word_accuracy": 0.0032,
+  "morph_macro_f1": 0.539,
+  "morph_weighted_f1": 0.539,
+  "complete_feats_exact_match_accuracy": 0.2335
+}
